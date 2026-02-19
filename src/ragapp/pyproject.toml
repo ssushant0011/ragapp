@@ -11,7 +11,7 @@ fastapi = "^0.111.1"
 python-dotenv = "^1.0.0"
 uvicorn = { version = "^0.23.2", extras = ["standard"] }
 pydantic-settings = "^2.2.1"
-python-multipart = "^0.0.9"
+python-multipart = "^0.0.22"
 aiostream = "^0.5.2"
 chromadb = "0.5.1"
 ollama = "^0.3.0"
@@ -51,7 +51,7 @@ llama-index-tools-requests = "^0.2.0"
 llama-index-indices-managed-llama-cloud = "^0.3.0"
 llama-index-postprocessor-cohere-rerank = "^0.2.0"
 markdown = "^3.7"
-xhtml2pdf = "^0.2.16"
+xhtml2pdf = "^0.2.17"
 
 
 
